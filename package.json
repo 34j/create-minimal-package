@@ -43,7 +43,7 @@
     "semantic-release": "semantic-release"
   },
   "devDependencies": {
-    "@antfu/eslint-config": "10.0.0",
+    "@antfu/eslint-config": "11.0.0",
     "@tsconfig/strictest": "2.0.9",
     "@types/node": "26.6.12",
     "@typescript-eslint/eslint-plugin": "8.75.0",
